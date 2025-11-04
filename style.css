@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+}
+
+/* Encabezado */
+.header {
+  background: linear-gradient(90deg, #0056b3, #007bff);
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+.logo span {
+  color: #ffeb3b;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.nav a:hover {
+  text-decoration: underline;
+  color: #ffeb3b;
+}
+
+/* Contenido principal */
+.main-content {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Noticia principal */
+.noticia-principal {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  margin-bottom: 2rem;
+}
+
+.noticia-principal img {
+  width: 100%;
+  display: block;
+}
+
+.texto-principal {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 1.5rem;
+  width: 100%;
+}
+
+.texto-principal h2 {
+  margin: 0 0 0.5rem 0;
+}
+
+.boton {
+  display: inline-block;
+  background: #ffeb3b;
+  color: #000;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.boton:hover {
+  background: #ffd600;
+}
+
+/* Noticias secundarias */
+.noticias-secundarias {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.noticias-secundarias article {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+.noticias-secundarias article:hover {
+  transform: scale(1.03);
+}
+
+.noticias-secundarias img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.noticias-secundarias h3 {
+  padding: 0.8rem;
+  font-size: 1.1rem;
+}
+
+/* Footer */
+.footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
